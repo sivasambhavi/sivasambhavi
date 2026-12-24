@@ -13,7 +13,7 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" width="300" alt="Woman typing on a laptop">
@@ -31,14 +31,14 @@ I build AI systems that hold up in production. I take a business problem from fi
 
 <br clear="right">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 ## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="32" alt=""> Results I have delivered
 
 <img src="./assets/results.svg" width="100%" alt="10M+ records processed every day; 40–60% faster Spark and Hive workloads; client onboarding under 1 day, was 2–4 weeks; about 60% less manual work in pipeline runs">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 ## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32" alt=""> Featured projects
@@ -66,7 +66,7 @@ I build AI systems that hold up in production. I take a business problem from fi
 
 Projects without a link are private or were built for an employer. More detail is on **[my portfolio site](https://sambhavi-fde.vercel.app/)**.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 ## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="32" alt=""> Coming next
@@ -82,7 +82,7 @@ Projects without a link are private or were built for an employer. More detail i
 
 **Learning now:** LLM evaluation and observability, MCP integrations, serving data to AI in production, and the AWS Certified Generative AI Developer – Professional exam.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="220" alt="Laptop showing animated charts">
@@ -152,7 +152,7 @@ Projects without a link are private or were built for an employer. More detail i
 
 <br clear="right">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
 <div align="center">
