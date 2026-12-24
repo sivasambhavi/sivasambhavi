@@ -1,12 +1,8 @@
-<p align="center">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/af212da4-8588-4d7c-8400-16e56f2746a0" width="560" alt="Woman working on a laptop with app windows floating around her">
-</p>
+<img src="./assets/banner.svg" width="100%" alt="S Sambhavi, Forward Deployed Engineer: applied AI, knowledge graphs and data platforms">
 
 <div align="center">
 
-# Hi, I'm Sambhavi <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="40" alt="waving hand">
-
-<img src="./assets/typing.svg" width="90%" alt="Forward deployed engineer, AI engineer and data engineer">
+<img src="./assets/typing.svg" width="90%" alt="I build AI agents on trusted data, RAG and knowledge graphs, and Spark, Airflow and AWS pipelines">
 
 <a href="https://sambhavi-fde.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4B35B0?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/s-sambhavi-gen-ai-focused/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -17,8 +13,6 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-
-<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" width="300" alt="Woman typing on a laptop">
 
 ## About me
 
@@ -31,19 +25,18 @@ I build AI systems that hold up in production. I take a business problem from fi
 
 **Open to forward deployed, applied AI and senior data engineering roles** in India, the US and the UK.
 
-<br clear="right">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="32" alt=""> Results I have delivered
+## Results I have delivered
 
 <img src="./assets/results.svg" width="100%" alt="10M+ records processed every day; 40–60% faster Spark and Hive workloads; client onboarding under 1 day, was 2–4 weeks; about 60% less manual work in pipeline runs">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32" alt=""> Featured projects
+## Featured projects
 
 ### AI and knowledge systems
 
@@ -71,7 +64,7 @@ Projects without a link are private or were built for an employer. More detail i
 <img src="./assets/divider.svg" width="100%" alt="">
 
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="32" alt=""> Coming next
+## Coming next
 
 | Project | What it will do |
 |---|---|
@@ -87,11 +80,7 @@ Projects without a link are private or were built for an employer. More detail i
 <img src="./assets/divider.svg" width="100%" alt="">
 
 
-<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="220" alt="Laptop showing animated charts">
-
 ## Toolkit
-
-<p><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="80" alt="Python"> <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="80" alt="Git"> <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="80" alt="GitHub"> <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80" alt="React"></p>
 
 **AI and agents**
 
@@ -152,22 +141,19 @@ Projects without a link are private or were built for an employer. More detail i
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 </p>
 
-<br clear="right">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
 
 <div align="center">
 
-## <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="32" alt=""> Let's build something
+## Let's talk
 
-Hiring, or have a data or AI problem that needs solving? I would love to hear about it.
+Hiring, or have a data or AI problem that needs solving?
 
-<a href="https://www.linkedin.com/in/s-sambhavi-gen-ai-focused/"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="70" alt="LinkedIn"></a>
-<a href="mailto:sivasambhavi92@gmail.com"><img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="70" alt="Email"></a>
-
-**[Book a 30-minute call](https://calendly.com/sivasambhavi92/30min)**
-
-<sub>GIFs from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs For GitHub</a></sub>
+<a href="https://sambhavi-fde.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4B35B0?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/s-sambhavi-gen-ai-focused/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://calendly.com/sivasambhavi92/30min"><img src="https://img.shields.io/badge/Book%20a%20call-0E9F7E?style=for-the-badge" alt="Book a call"></a>
+<a href="mailto:sivasambhavi92@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
