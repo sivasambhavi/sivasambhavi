@@ -18,7 +18,7 @@
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" width="300" alt="Woman typing on a laptop">
 
-## About me
+### About me
 
 I build AI systems that hold up in production. I take a business problem from first conversation to working software: the data platform, the knowledge layer, the AI agent on top, and the checks that make it safe to rely on.
 
@@ -87,7 +87,7 @@ Projects without a link are private or were built for an employer. More detail i
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="220" alt="Laptop showing animated charts">
 
-## Toolkit
+### Toolkit
 
 <p><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="80" alt="Python"> <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="80" alt="Git"> <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="80" alt="GitHub"> <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80" alt="React"></p>
 
